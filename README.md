@@ -39,7 +39,7 @@
 <td><img src="docs/meta.webp" alt="Hero tier list with a rank slider"><br><b>📊 Meta:</b> tier lists by rank</td>
 </tr>
 <tr>
-<td colspan="2"><img src="docs/themes.webp" alt="The home page in eight colour themes"><br><b>🎨 Themes:</b> eight looks to pick from in Settings</td>
+<td colspan="2"><img src="docs/themes.webp" alt="The home page in three of the eight colour themes"><br><b>🎨 Themes:</b> three of the eight looks you can pick in Settings</td>
 </tr>
 </table>
 
