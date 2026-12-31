@@ -30,7 +30,7 @@
 | [dato (video)](https://www.youtube.com/watch?v=Fy7MfEzLVfM) | Box routes video (linked, not copied) | licence not stated, check before reusing |
 | [WouksDeadlockAcademy (video)](https://www.youtube.com/watch?v=7jbofa8CUUs) | Boxes and statues video (linked, not copied) | licence not stated, check before reusing |
 | [Source 2 Viewer](https://github.com/ValveResourceFormat/ValveResourceFormat) | Used to read the game files (not included here) | MIT |
-| [d3 7.9.0](https://github.com/d3/d3/blob/main/LICENSE) | Charts, loaded from jsDelivr | ISC-style permission text, Copyright 2010-2026 Mike Bostock; keep the copyright and permission notice in copies. No share-alike |
+| [d3 7.9.0](https://github.com/d3/d3/blob/main/LICENSE) | Charts, included as `src/d3.min.js` | ISC-style permission text, Copyright 2010-2026 Mike Bostock; keep the copyright and permission notice in copies. No share-alike |
 
 Deadlock and its artwork are property of Valve Corporation. This is an unofficial fan project, not affiliated with, sponsored or endorsed by Valve.
 
@@ -38,6 +38,6 @@ Made by whirrmood with assistance from Claude Opus 5.6.
 
 ## Attribution and share-alike
 
-- Required attribution: d3 (keep its notice if you copy the library).
+- Required attribution: d3. Its notice is in `src/d3-LICENSE.txt`.
 - Share-alike: none confirmed. Liquipedia and possibly the Deadlock Wiki may require attribution and share-alike; this was not confirmed.
 - Everything marked "not stated" has not been cleared for reuse. Ask the owner before publishing their numbers or text.

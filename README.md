@@ -113,7 +113,7 @@ Links and licence notes for each source are in `CREDITS.md`.
 
 - Looking someone up sends that number or name to deadlock-api.com. Nothing else is sent there.
 - Matches you keep are stored only in your browser. Clearing your browser data deletes them, so make a backup.
-- The page loads its chart library, d3, from jsDelivr.
+- Nothing else loads from other sites. Links you press do open them.
 
 ## Licence and art
 
