@@ -6,6 +6,8 @@
 
 **Your Deadlock rank, heroes, builds and counters in one place.**
 
+### [▶️ Try it in your browser](https://whirrmood.github.io/frenzy-dl/)
+
 ![Status](https://img.shields.io/badge/status-alpha%201.0-d9a6f0?style=flat-square)
 ![Code](https://img.shields.io/badge/code-MIT-7a2a6a?style=flat-square)
 ![Runs in](https://img.shields.io/badge/runs%20in-your%20browser-4b2a86?style=flat-square)
@@ -51,6 +53,11 @@
 
 ## 🚀 Get started
 
+**Open [Frenzy in your browser](https://whirrmood.github.io/frenzy-dl/).** There is nothing to install.
+
+<details>
+<summary><b>💻 Run it on your own PC instead</b></summary>
+
 1. Install [Python](https://www.python.org/downloads/) if you don't have it.
 2. On this page, press **Code**, then **Download ZIP**, and unzip it.
 3. Open a terminal in that folder and run:
@@ -61,8 +68,8 @@
 
 4. Open **http://localhost:8000** in your browser. Keep the terminal open while you use it.
 
-> [!NOTE]
-> Double-clicking `index.html` does not work. Browsers block the data files that way.
+**Note:** double-clicking `index.html` does not work. Browsers block the data files that way.
+</details>
 
 ### See your own stats
 
@@ -102,7 +109,7 @@ Matches can take a while to reach deadlock-api.com. Wait, then press the round a
 <details>
 <summary><b>Pictures are missing</b></summary>
 
-Check that the terminal is still open, then refresh the page. The art loads from your PC, so it stops when the terminal closes.
+Refresh the page. If you run Frenzy on your own PC, check that the terminal is still open too. The art stops loading when it closes.
 </details>
 
 <details>
