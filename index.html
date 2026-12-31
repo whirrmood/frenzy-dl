@@ -7,11 +7,11 @@
 <meta name="description" content="Frenzy is a fan-made stats dashboard, build maker and counter guide for Deadlock.">
 <meta name="theme-color" content="#0f0c14">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext x='50' y='54' font-size='88' text-anchor='middle' dominant-baseline='central'%3E%F0%9F%A9%B8%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="src/base.css">
+<link rel="stylesheet" href="src/base.css?v=2026-12-31b">
 <script src="src/d3.min.js"></script>
-<script src="src/config.js"></script>
-<script src="src/runtime.js"></script>
-<script src="src/hero-fx.js" defer></script>
+<script src="src/config.js?v=2026-12-31b"></script>
+<script src="src/runtime.js?v=2026-12-31b"></script>
+<script src="src/hero-fx.js?v=2026-12-31b" defer></script>
 </head>
 <body>
 <noscript>This page needs JavaScript turned on.</noscript>
@@ -807,7 +807,7 @@ const stepName=k=>{const n=12+k;if(n<0||n>65)return '';return TIER[Math.floor(n/
 dash.draw('ranked',e=>{const d=dash.data('ranked');if(fail(e,d)||!d.data.length)return;const v=d.data.map(r=>r.total/1000),lo=Math.floor(Math.min(...v)),hi=Math.ceil(Math.max(...v)+.01);
   plot(e,d.data,{left:78,domain:[lo-.06,hi+.06],ticks:d3.range(lo,hi+1),fmt:k=>hi-lo>12&&k%6?'':stepName(k),v:r=>r.total/1000,dots:true,tip:r=>sg(r.points)+' · '+badge(r.badge)+(r.into==null?'':' '+r.into.toLocaleString('en-US')+'/'+r.need.toLocaleString('en-US')),label:'Rank points after each ranked match, with a line at each rank step'});});</script>
 
-<link rel="stylesheet" href="src/more.css">
+<link rel="stylesheet" href="src/more.css?v=2026-12-31b">
 <script>dashStart(["items", "c9games", "c9buys", "c9players", "c9results", "itemvalue", "itemmeta", "invest", "counters", "ascend", "meta", "prometa", "clock", "matchups", "counteritems", "kitinfo", "boxmap", "combos", "metarank", "propicks", "shopitems", "herostats", "beat", "abils", "notes", "skills", "mains", "roster"]);</script>
 </body>
 </html>

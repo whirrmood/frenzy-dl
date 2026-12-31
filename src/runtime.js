@@ -1,3 +1,5 @@
+// the ?v= from index.html, so the data always matches the page
+const VER = new URL(document.currentScript.src).search;
 // Small stand-in for the host runtime: datasets, cached calculations, redraws, local storage.
 (function () {
   const KEY = 'deadlock-dash:';
@@ -67,7 +69,7 @@
     probe.src = 'assets/face256.webp';
     try {
       await Promise.all(names.concat('demo_matches', 'demo_unlocked', 'ingame').map(async n => {
-        const r = await fetch('data/' + n + '.json');
+        const r = await fetch('data/' + n + '.json' + VER);
         if (!r.ok) throw new Error(n + ' ' + r.status);
         sets[n] = (await r.json()).rows;
       }));
