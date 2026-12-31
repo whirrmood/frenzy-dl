@@ -4,6 +4,7 @@
 --cds-font-size-title:26px;--cds-font-weight-medium:600;--cds-ease-out:ease-out;--cds-dur-slow:.2s;--s:#2a78d6;
 --font-serif:Georgia,serif;--font-sans:system-ui,sans-serif}
 body{margin:0;padding:12px;background:#0f0c14;color:var(--color-fg);font-family:var(--font-sans)}
+#brand{position:absolute;left:32px;top:12px;margin:0;font-size:12px;line-height:16px;color:#a79fb2;white-space:nowrap}#brand b{color:#f6f2ec;font-weight:600}@media (max-width:520px){#brand{left:22px;top:4px}#brand .ver{display:none}}
 #demo-note{margin:0 0 8px;font-size:12px;color:#a79fb2;text-align:right}
 /* plain tiles when the art pack is not installed */
 html.noart .dl :is(.face,.it,.pc){background-image:none!important;background-color:#282830}

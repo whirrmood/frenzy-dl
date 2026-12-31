@@ -74,7 +74,7 @@
         sets[n] = (await r.json()).rows;
       }));
     } catch (e) {
-      document.body.textContent = 'Could not load the data files. Open this page through a web server (see README.md), not as a file.';
+      document.body.textContent = 'Could not load the data files. Open this page through a web server (see docs/run-on-your-pc.md), not as a file.';
       throw e;
     }
     // Draw whatever a tab or button has just revealed.

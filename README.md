@@ -1,12 +1,14 @@
 <div align="center">
 
-<img src="docs/banner.webp" alt="Frenzy, a Deadlock stats dashboard" width="100%">
+<a href="https://whirrmood.github.io/frenzy-dl/"><img src="docs/banner.webp" alt="Open Frenzy, a Deadlock stats dashboard" width="100%"></a>
 
 # 🩸 Frenzy
 
 **Your Deadlock rank, heroes, builds and counters in one place.**
 
-### [▶️ Try it in your browser](https://whirrmood.github.io/frenzy-dl/)
+## [▶️ Open Frenzy](https://whirrmood.github.io/frenzy-dl/)
+
+Nothing to install. It runs in your browser.
 
 ![Status](https://img.shields.io/badge/status-alpha%201.0-d9a6f0?style=flat-square)
 ![Code](https://img.shields.io/badge/code-MIT-7a2a6a?style=flat-square)
@@ -29,49 +31,33 @@
 | 📊 **See who is strong** | Tier lists for every rank group, up to the pros |
 | 🗺️ **Farm faster** | Box routes for each lane, with match timings |
 
-## 📸 A closer look
+## 📸 See the pages
+
+Press a picture to open that page.
 
 <table>
 <tr>
-<td width="50%"><img src="docs/ranked.webp" alt="Ranked page with hero cards and a climb chart"><br><b>🏆 Ranked:</b> your heroes and your climb</td>
-<td width="50%"><img src="docs/counters.webp" alt="Counters page with six enemies picked"><br><b>⚔️ Counters:</b> how you do against their team</td>
+<td width="50%"><a href="https://whirrmood.github.io/frenzy-dl/#ranked-tab"><img src="docs/ranked.webp" alt="Ranked page with hero cards and a climb chart"></a><br><b>🏆 Ranked:</b> your heroes and your climb</td>
+<td width="50%"><a href="https://whirrmood.github.io/frenzy-dl/#cnt-tab"><img src="docs/counters.webp" alt="Counters page with six enemies picked"></a><br><b>⚔️ Counters:</b> how you do against their team</td>
 </tr>
 <tr>
-<td><img src="docs/builds.webp" alt="Build browser showing a pro build by game stage"><br><b>🛠️ Builds:</b> what to buy, and when</td>
-<td><img src="docs/meta.webp" alt="Hero tier list with a rank slider"><br><b>📊 Meta:</b> tier lists by rank</td>
+<td><a href="https://whirrmood.github.io/frenzy-dl/#builds"><img src="docs/builds.webp" alt="Build browser showing a pro build by game stage"></a><br><b>🛠️ Builds:</b> what to buy, and when</td>
+<td><a href="https://whirrmood.github.io/frenzy-dl/#meta-tab"><img src="docs/meta.webp" alt="Hero tier list with a rank slider"></a><br><b>📊 Meta:</b> tier lists by rank</td>
 </tr>
 <tr>
-<td colspan="2"><img src="docs/themes.webp" alt="The home page in three of the eight colour themes"><br><b>🎨 Themes:</b> three of the eight looks you can pick in Settings</td>
+<td colspan="2"><a href="https://whirrmood.github.io/frenzy-dl/#settings"><img src="docs/themes.webp" alt="The home page in three of the eight colour themes"></a><br><b>🎨 Themes:</b> three of the eight looks you can pick in Settings</td>
 </tr>
 </table>
 
 <details>
 <summary><b>🗺️ See the map page</b></summary>
 <br>
-<img src="docs/map.webp" alt="Map page with a numbered box route">
+<a href="https://whirrmood.github.io/frenzy-dl/#map-tab"><img src="docs/map.webp" alt="Map page with a numbered box route"></a>
 </details>
 
 ## 🚀 Get started
 
-**Open [Frenzy in your browser](https://whirrmood.github.io/frenzy-dl/).** There is nothing to install.
-
-<details>
-<summary><b>💻 Run it on your own PC instead</b></summary>
-
-1. Install [Python](https://www.python.org/downloads/) if you don't have it.
-2. On this page, press **Code**, then **Download ZIP**, and unzip it.
-3. Open a terminal in that folder and run:
-
-   ```
-   python -m http.server 8000
-   ```
-
-4. Open **http://localhost:8000** in your browser. Keep the terminal open while you use it.
-
-**Note:** double-clicking `index.html` does not work. Browsers block the data files that way.
-</details>
-
-### See your own stats
+**[Open Frenzy](https://whirrmood.github.io/frenzy-dl/)**, then:
 
 1. On Home, find **Want to see someone's stats?**
 2. Put in your friend code and press **Show stats**.
@@ -109,7 +95,7 @@ Matches can take a while to reach deadlock-api.com. Wait, then press the round a
 <details>
 <summary><b>Pictures are missing</b></summary>
 
-Refresh the page. If you run Frenzy on your own PC, check that the terminal is still open too. The art stops loading when it closes.
+Refresh the page. If you run your own copy, see [Run it on your PC](docs/run-on-your-pc.md).
 </details>
 
 <details>
@@ -198,6 +184,10 @@ Player matches are live, from [deadlock-api.com](https://deadlock-api.com/), a c
 </details>
 
 Links and licence notes for every source are in [CREDITS.md](CREDITS.md).
+
+## 💻 Want your own copy?
+
+Most people don't need one. If you do, see [Run Frenzy on your own PC](docs/run-on-your-pc.md).
 
 ## ⚖️ Licence
 
