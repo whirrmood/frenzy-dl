@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://whirrmood.github.io/frenzy-dl/"><img src="docs/banner.webp" alt="Open Frenzy, a Deadlock stats dashboard" width="100%"></a>
+<a href="https://whirrmood.github.io/frenzy-dl/"><img src="docs/images/banner.webp" alt="Open Frenzy, a Deadlock stats dashboard" width="100%"></a>
 
 # 🩸 Frenzy
 
@@ -37,22 +37,22 @@ Press a picture to open that page.
 
 <table>
 <tr>
-<td width="50%"><a href="https://whirrmood.github.io/frenzy-dl/#ranked-tab"><img src="docs/ranked.webp" alt="Ranked page with hero cards and a climb chart"></a><br><b>🏆 Ranked:</b> your heroes and your climb</td>
-<td width="50%"><a href="https://whirrmood.github.io/frenzy-dl/#cnt-tab"><img src="docs/counters.webp" alt="Counters page with six enemies picked"></a><br><b>⚔️ Counters:</b> how you do against their team</td>
+<td width="50%"><a href="https://whirrmood.github.io/frenzy-dl/#ranked-tab"><img src="docs/images/ranked.webp" alt="Ranked page with hero cards and a climb chart"></a><br><b>🏆 Ranked:</b> your heroes and your climb</td>
+<td width="50%"><a href="https://whirrmood.github.io/frenzy-dl/#cnt-tab"><img src="docs/images/counters.webp" alt="Counters page with six enemies picked"></a><br><b>⚔️ Counters:</b> how you do against their team</td>
 </tr>
 <tr>
-<td><a href="https://whirrmood.github.io/frenzy-dl/#builds"><img src="docs/builds.webp" alt="Build browser showing a pro build by game stage"></a><br><b>🛠️ Builds:</b> what to buy, and when</td>
-<td><a href="https://whirrmood.github.io/frenzy-dl/#meta-tab"><img src="docs/meta.webp" alt="Hero tier list with a rank slider"></a><br><b>📊 Meta:</b> tier lists by rank</td>
+<td><a href="https://whirrmood.github.io/frenzy-dl/#builds"><img src="docs/images/builds.webp" alt="Build browser showing a pro build by game stage"></a><br><b>🛠️ Builds:</b> what to buy, and when</td>
+<td><a href="https://whirrmood.github.io/frenzy-dl/#meta-tab"><img src="docs/images/meta.webp" alt="Hero tier list with a rank slider"></a><br><b>📊 Meta:</b> tier lists by rank</td>
 </tr>
 <tr>
-<td colspan="2"><a href="https://whirrmood.github.io/frenzy-dl/#settings"><img src="docs/themes.webp" alt="The home page in three of the eight colour themes"></a><br><b>🎨 Themes:</b> three of the eight looks you can pick in Settings</td>
+<td colspan="2"><a href="https://whirrmood.github.io/frenzy-dl/#settings"><img src="docs/images/themes.webp" alt="The home page in three of the eight colour themes"></a><br><b>🎨 Themes:</b> three of the eight looks you can pick in Settings</td>
 </tr>
 </table>
 
 <details>
 <summary><b>🗺️ See the map page</b></summary>
 <br>
-<a href="https://whirrmood.github.io/frenzy-dl/#map-tab"><img src="docs/map.webp" alt="Map page with a numbered box route"></a>
+<a href="https://whirrmood.github.io/frenzy-dl/#map-tab"><img src="docs/images/map.webp" alt="Map page with a numbered box route"></a>
 </details>
 
 ## 🚀 Get started
@@ -63,14 +63,29 @@ Press a picture to open that page.
 2. Put in your friend code and press **Show stats**.
 3. Press **This is me, keep it**. After that, the round arrow button loads your new matches.
 
+Until then you see a made-up demo player. Stuck? Press **Help** in the top corner of any page.
+
 ### Handy keys
 
 | Key | What it does |
 |---|---|
 | `/` | Search heroes, items and pages |
 | `1` to `8` | Switch tabs |
+| `?` | Open help |
 
 ## ❓ FAQ
+
+<details>
+<summary><b>Why does it show someone else's stats?</b></summary>
+
+That is the demo player. Load your own matches and it goes away.
+</details>
+
+<details>
+<summary><b>Why is a hero missing from my list?</b></summary>
+
+The Heroes list only shows heroes with 5 or more matches. Also check whether Ranked, Unranked or All is picked at the top.
+</details>
 
 <details>
 <summary><b>Where do I find my friend code or Steam ID?</b></summary>

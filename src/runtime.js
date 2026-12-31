@@ -27,8 +27,6 @@
   const all = () => {
     watchers.forEach(guard);
     draws.forEach(drawOne);
-    const note = document.getElementById('demo-note');
-    if (note) note.hidden = own();
   };
   window.dash = {
     colors: ['var(--s)'],
