@@ -125,6 +125,14 @@ Often, yes. Open `https://api.deadlock-api.com/v1/players/FRIEND_CODE/match-hist
 </details>
 
 <details>
+<summary><b>Can I use my own match file?</b></summary>
+
+Yes. Press **Add matches** and pick your `.json` file, or drop it on the page. Match files from deadlock-api.com work, and the file stays in your browser.
+
+It has the same details as a friend code lookup, so you don't need both. If your file only covers part of your matches, the round arrow button gets the rest. You can add a newer file later: new matches are added and saved ones are updated.
+</details>
+
+<details>
 <summary><b>How do I move my data to another browser?</b></summary>
 
 Open Settings and press **Back up everything**. In the other browser, drop that file into **Add matches**.
