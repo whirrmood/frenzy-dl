@@ -1,0 +1,10 @@
+:root{--color-fg:#111;--color-bg:#fff;--color-ok:#0a7d33;--color-bad:#b3261e;--color-panel:#fff;--color-border-line:#ddd;--color-fg-muted:#666;
+--cds-text-secondary:#555;--cds-radius:10px;--cds-pad-lg:18px;--cds-gap-lg:18px;--cds-gap-md:12px;--cds-chart-grid:#e6e6e6;--cds-chart-axis:#999;
+--cds-chart-muted:#aaa;--cds-chart-reference:#666;--cds-font-size-caption:12px;--cds-font-size-body:14px;--cds-font-size-heading:16px;
+--cds-font-size-title:26px;--cds-font-weight-medium:600;--cds-ease-out:ease-out;--cds-dur-slow:.2s;--s:#2a78d6;
+--font-serif:Georgia,serif;--font-sans:system-ui,sans-serif}
+body{margin:0;padding:12px;background:#0f0c14;color:var(--color-fg);font-family:var(--font-sans)}
+#demo-note{margin:0 0 8px;font-size:12px;color:#a79fb2;text-align:right}
+/* plain tiles when the art pack is not installed */
+html.noart .dl :is(.face,.it,.pc){background-image:none!important;background-color:#282830}
+html.noart .dl :is(.face,.it,.pc)[data-ini]::after{content:attr(data-ini);display:grid;place-items:center;width:100%;height:100%;color:#fff;font:600 12px var(--font-sans)}
