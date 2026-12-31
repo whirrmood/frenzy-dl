@@ -3,7 +3,7 @@
 | Source | What it gave | Licence |
 |---|---|---|
 | [Valve](https://www.playdeadlock.com/) | **All artwork in `assets/`**, plus map, item, hero and ability data | Copyright Valve Corporation, all rights reserved. Not covered by this repo's licence |
-| [deadlock-api.com](https://deadlock-api.com/) | Match data and the match file format ([terms](https://live.deadlock-api.com/legal/terms)) | See terms: no reselling or sublicensing API access |
+| [deadlock-api.com](https://deadlock-api.com/) | Match data, the match file format and ranked season rules ([terms](https://live.deadlock-api.com/legal/terms)) | See terms: no reselling or sublicensing API access |
 | [Deadlock Handbook](https://deadlockhandbook.com/) | Item buy rates and scores, counters | licence not stated, check before reusing |
 | [ReconLock](https://reconlock.com/meta) | Hero meta and matchups | licence not stated, check before reusing |
 | [deadlocked.gg](https://deadlocked.gg/hero-tier-list/) | Hero tier list | licence not stated, check before reusing |

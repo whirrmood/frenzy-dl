@@ -5,3 +5,12 @@ __pycache__/
 *match-history*.json
 *mate-stats*.json
 deadlock-player-*.json
+frenzy-backup*.json
+# private notes and settings
+.claude/
+CLAUDE.md
+.mcp.json
+.env*
+.vscode/
+*.bak
+*.backup*

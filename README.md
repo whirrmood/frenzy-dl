@@ -1,64 +1,141 @@
-# Frenzy
+<div align="center">
 
-**Alpha 1.0.** A fan-made stats dashboard for Valve's Deadlock. Put in a friend code or Steam ID to see someone's rank progress, win rates and best heroes. It also has a build maker with real item stats, tips for beating each hero, tier lists by rank, simple combos and box routes on the map. It runs in your browser.
+<img src="docs/banner.webp" alt="Frenzy, a Deadlock stats dashboard" width="100%">
 
-**Made by whirrmood with assistance from Claude Opus 5.6.**
+# 🩸 Frenzy
 
-![Screenshot with demo data](docs/screenshot.png)
+**Your Deadlock rank, heroes, builds and counters in one place.**
 
-Not affiliated with or endorsed by Valve.
+![Status](https://img.shields.io/badge/status-alpha%201.0-d9a6f0?style=flat-square)
+![Code](https://img.shields.io/badge/code-MIT-7a2a6a?style=flat-square)
+![Runs in](https://img.shields.io/badge/runs%20in-your%20browser-4b2a86?style=flat-square)
 
-## Start it
+[Features](#-features) · [Get started](#-get-started) · [FAQ](#-faq) · [Privacy](#-privacy) · [Data](#-where-the-data-comes-from) · [Credits](CREDITS.md)
 
-You need [Python](https://www.python.org/downloads/). In this folder, run:
+</div>
 
-    python -m http.server 8000
+> Fan-made. Not affiliated with or endorsed by Valve. The pictures show a made-up demo player.
 
-Then open http://localhost:8000. Double-clicking `index.html` does not work, because browsers block the data files that way. It also works on GitHub Pages.
+## ✨ Features
 
-## See someone's stats
+| | |
+|---|---|
+| 🔎 **Look anyone up** | Type a friend code, Steam ID or Steam name |
+| 🏆 **Follow your climb** | Rank points, win rates, streaks and your best heroes |
+| ⚔️ **Beat their team** | Pick up to six enemies and see what to play and buy |
+| 🛠️ **Plan builds** | Real item stats, pro builds and builds you can share |
+| 📊 **See who is strong** | Tier lists for every rank group, up to the pros |
+| 🗺️ **Farm faster** | Box routes for each lane, with match timings |
 
-1. On the Home page, find **"Want to see someone's stats?"**
-2. Put in a friend code or Steam ID and press **Show stats**.
-3. If it is you, press **"This is me, keep it"**. From then on, the round arrow button at the top loads your new matches.
+## 📸 A closer look
 
-Until you do this, the page shows made-up demo matches. The `?` next to the box explains where to find your number.
+<table>
+<tr>
+<td width="50%"><img src="docs/ranked.webp" alt="Ranked page with hero cards and a climb chart"><br><b>🏆 Ranked:</b> your heroes and your climb</td>
+<td width="50%"><img src="docs/counters.webp" alt="Counters page with six enemies picked"><br><b>⚔️ Counters:</b> how you do against their team</td>
+</tr>
+<tr>
+<td><img src="docs/builds.webp" alt="Build browser showing a pro build by game stage"><br><b>🛠️ Builds:</b> what to buy, and when</td>
+<td><img src="docs/meta.webp" alt="Hero tier list with a rank slider"><br><b>📊 Meta:</b> tier lists by rank</td>
+</tr>
+<tr>
+<td colspan="2"><img src="docs/themes.webp" alt="The home page in eight colour themes"><br><b>🎨 Themes:</b> eight looks to pick from in Settings</td>
+</tr>
+</table>
 
-## FAQ
+<details>
+<summary><b>🗺️ See the map page</b></summary>
+<br>
+<img src="docs/map.webp" alt="Map page with a numbered box route">
+</details>
 
-**Where is my friend code?**
-In Steam, open Friends, then Add a Friend. It is the number shown there.
+## 🚀 Get started
 
-**Where is my Steam ID?**
-In Steam, click your name at the top right, then Account details. It is the 17-digit number under your name.
+1. Install [Python](https://www.python.org/downloads/) if you don't have it.
+2. On this page, press **Code**, then **Download ZIP**, and unzip it.
+3. Open a terminal in that folder and run:
 
-**What else can I type in?**
-A Steam profile link, a SteamID like `[U:1:12345]`, or a Steam name. A name shows a list to pick from.
+   ```
+   python -m http.server 8000
+   ```
 
-**It says no matches were found.**
-Check the number first. If it is right, the stats site has not collected that player's matches. It can only show what deadlock-api.com has stored.
+4. Open **http://localhost:8000** in your browser. Keep the terminal open while you use it.
 
-**My newest match is missing.**
+> [!NOTE]
+> Double-clicking `index.html` does not work. Browsers block the data files that way.
+
+### See your own stats
+
+1. On Home, find **Want to see someone's stats?**
+2. Put in your friend code and press **Show stats**.
+3. Press **This is me, keep it**. After that, the round arrow button loads your new matches.
+
+### Handy keys
+
+| Key | What it does |
+|---|---|
+| `/` | Search heroes, items and pages |
+| `1` to `8` | Switch tabs |
+
+## ❓ FAQ
+
+<details>
+<summary><b>Where do I find my friend code or Steam ID?</b></summary>
+
+- **Friend code:** in Steam, open Friends, then Add a Friend. It is the number shown there.
+- **Steam ID:** in Steam, click your name at the top right, then Account details. It is the 17-digit number under your name.
+- **Also works:** a Steam profile link, a SteamID like `[U:1:12345]`, or a Steam name.
+</details>
+
+<details>
+<summary><b>It says no matches were found</b></summary>
+
+Check the number first. If it is right, the stats site has not collected that player's matches. Frenzy can only show what deadlock-api.com has stored.
+</details>
+
+<details>
+<summary><b>My newest match is missing</b></summary>
+
 Matches can take a while to reach deadlock-api.com. Wait, then press the round arrow button.
+</details>
 
-**The stats site did not answer. Can I still use this?**
-Yes. Open `https://api.deadlock-api.com/v1/players/FRIEND_CODE/match-history` in your browser and save it as a `.json` file. Then press "Add matches" and pick the file. You can also copy that whole page and paste it onto the dashboard. For teammates, do the same with `mate-stats` in place of `match-history`.
+<details>
+<summary><b>Pictures are missing</b></summary>
 
-**I added a .json file and something looks old.**
-Press the round arrow button at the top.
+Check that the terminal is still open, then refresh the page. The art loads from your PC, so it stops when the terminal closes.
+</details>
 
-**Does looking someone up save or change anything?**
-No. It is only shown to you, and "Back to my stats" closes it.
+<details>
+<summary><b>Why are my rank points an estimate?</b></summary>
 
-**Why does the rank say it is an estimate?**
-The match data has the rank after each match and the points won or lost, but not the exact total. The page works the total out from those.
+The match data has your rank after each match and the points you won or lost, but not your exact total. Frenzy works it out from those. A step is 1,000 points, and the last step of a rank (VI) is 1,500. Eternus steps have no set size, so no points are shown there.
+</details>
 
-**How do I move my data to another browser?**
-Settings, then "Back up everything". Drop that file into "Add matches" in the other browser.
+<details>
+<summary><b>Frenzy can't reach the stats site. Can I still use this?</b></summary>
 
-## Where the data comes from
+Often, yes. Open `https://api.deadlock-api.com/v1/players/FRIEND_CODE/match-history` in your browser and save it as a `.json` file. Then press **Add matches** and pick the file. You can also copy that whole page and paste it onto the dashboard. For teammates, use `mate-stats` in place of `match-history`.
+</details>
 
-**Live, only when you ask for it.** The page calls [deadlock-api.com](https://deadlock-api.com/), a community site that is not run by Valve:
+<details>
+<summary><b>How do I move my data to another browser?</b></summary>
+
+Open Settings and press **Back up everything**. In the other browser, drop that file into **Add matches**.
+</details>
+
+## 🔒 Privacy
+
+- ✅ Matches you keep are saved **only in your browser**.
+- ✅ Looking someone up does not save or change anything.
+- 📡 The number or name you look up is sent to deadlock-api.com. Nothing else is.
+- 🧹 Clearing your browser data deletes your saved matches, so make a backup.
+
+## 📚 Where the data comes from
+
+Player matches are live, from [deadlock-api.com](https://deadlock-api.com/), a community site not run by Valve. Everything else is a **snapshot from December 25 to 31, 2026** and does not update itself.
+
+<details>
+<summary><b>Live data</b></summary>
 
 | Address | What it gives | When |
 |---|---|---|
@@ -66,10 +143,10 @@ Settings, then "Back up everything". Drop that file into "Add matches" in the ot
 | `/v1/players/{id}/mate-stats` | Teammates, with wins and matches together | Looking someone up |
 | `/v1/players/steam` | The player's Steam name | Looking someone up |
 | `/v1/players/steam-search` | Players that match a name | Typing a name instead of a number |
+</details>
 
-Everything on Home, Ranked and My stats is worked out in your browser from those matches.
-
-**Saved in this folder.** These are snapshots from December 25 to 31, 2026. They do not update themselves.
+<details>
+<summary><b>Saved data, file by file</b></summary>
 
 | Files in `data/` | What they are | From |
 |---|---|---|
@@ -92,29 +169,27 @@ Everything on Home, Ranked and My stats is worked out in your browser from those
 | `boxmap`, `clock` | Box positions and match timings | Deadlock game files, Deadlock Wiki |
 | `notes` | The text in the info bubbles | Written for this page |
 | `demo_matches`, `demo_unlocked` | The demo player | Made up |
+</details>
 
-Links and licence notes for each source are in `CREDITS.md`.
+<details>
+<summary><b>Rank groups</b></summary>
 
-## Rank groups
+| Group | Ranks |
+|---|---|
+| Low | Initiate, Seeker, Acolyte, Sentinel |
+| Mid | Mystic, Ritualist, Emissary, Oracle |
+| High | Phantom, Ascendant, Eternus |
+| Pros | Eternus 6 and the top 500 |
+</details>
 
-- **Low:** Initiate, Seeker, Acolyte, Sentinel
-- **Mid:** Mystic, Ritualist, Emissary, Oracle
-- **High:** Phantom, Ascendant, Eternus
-- **Pros:** Eternus 6 and the top 500
+Links and licence notes for every source are in [CREDITS.md](CREDITS.md).
 
-## Handy things
+## ⚖️ Licence
 
-- Press `/` to search heroes, items and pages. Keys `1` to `8` switch tabs.
-- Eight themes are under Settings. Their names only describe the colours. None of those companies or projects is involved.
-- "Copy build" in the build maker turns a build into text you can send to a friend.
-- `src/config.js` has two settings: your starting rank points and your deaths goal.
+The code is [MIT](LICENSE). Hero, item, ability and rank art belongs to Valve and is not covered. The numbers from other sites are not covered either, and will be removed if an owner asks. Theme names only describe the colours. None of those companies or projects is involved.
 
-## Privacy
+<div align="center">
 
-- Looking someone up sends that number or name to deadlock-api.com. Nothing else is sent there.
-- Matches you keep are stored only in your browser. Clearing your browser data deletes them, so make a backup.
-- Nothing else loads from other sites. Links you press do open them.
+**Made by whirrmood with assistance from Claude Opus 5.6.**
 
-## Licence and art
-
-The code is MIT (see `LICENSE`). Hero, item, ability and rank art belongs to Valve and is not covered. The third-party numbers are not covered either. They are here for this fan page only and will be removed if an owner asks. See `CREDITS.md`.
+</div>
